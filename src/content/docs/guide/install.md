@@ -9,7 +9,7 @@ description: "安装 MujoVerse 四个模组，或直接下载博物馆整合包�
 
 [下载十模组整合包（.mrpack）](https://github.com/MujoVerse/ecosystem/releases/download/v1.21.1-rc.1/MujoVerse-Ecosystem-1.21.1-rc.1.mrpack)，在 Prism Launcher 或 Modrinth App 中导入为**新实例**。需要 Java 21 和 Minecraft Java 账号。启动后打开 **MujoVerse Museum** 参观 34 件展品，或进入 **MujoVerse FPV Airfield** 练飞；也可以新建创造模式世界，试驾四种实时机器人。
 
-[手装十个 JAR](https://github.com/MujoVerse/ecosystem/releases/download/v1.21.1-rc.1/MujoVerse-Ecosystem-mods.zip) · [108 秒生态教学](https://github.com/MujoVerse/ecosystem/releases/download/v1.21.1-rc.1/MujoVerse-Ecosystem-Guide.zh-CN.mp4) · [115 秒 Go1 入门](https://github.com/MujoVerse/ecosystem/releases/download/v1.21.1-rc.1/MujoVerse-Go1-Guide.zh-CN.mp4) · [独立模组、SDK、模板和 VS2](https://github.com/MujoVerse/ecosystem/releases/tag/v1.21.1-rc.1)。手装时另加 Fabric API 0.116.17+1.21.1。VS2 只装在**独立的 1.20.1 实例**。
+[手装十个 JAR](https://github.com/MujoVerse/ecosystem/releases/download/v1.21.1-rc.1/MujoVerse-Ecosystem-mods.zip) · [85 秒生态教学](https://github.com/MujoVerse/ecosystem/releases/download/v1.21.1-rc.1/MujoVerse-Ecosystem-Guide.zh-CN.mp4) · [96 秒 Go1 入门](https://github.com/MujoVerse/ecosystem/releases/download/v1.21.1-rc.1/MujoVerse-Go1-Guide.zh-CN.mp4) · [独立模组、SDK、模板和 VS2](https://github.com/MujoVerse/ecosystem/releases/tag/v1.21.1-rc.1)。手装时另加 Fabric API 0.116.17+1.21.1。VS2 只装在**独立的 1.20.1 实例**。
 
 T2 展品和舞蹈可直接使用。实时 T2 需自备合法匹配资产；适配模板不带模型和策略权重。
 

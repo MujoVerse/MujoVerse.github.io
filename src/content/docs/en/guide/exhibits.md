@@ -1,9 +1,9 @@
 ---
 title: Robot catalogue
-description: "33 robot exhibits, pedestals and info cards."
+description: "34 robot exhibits, pedestals and info cards."
 ---
 
-The catalogue holds 33 robots built from public models: humanoids, quadrupeds, bipeds, arms, dexterous hands, mobile manipulators and drones. Each one ships with its upstream licence.
+The catalogue holds 34 robots built from public models: humanoids, quadrupeds, bipeds, arms, dexterous hands, mobile manipulators and drones. Each one ships with its upstream licence.
 
 ## Placing exhibits
 

@@ -30,6 +30,7 @@ export default defineConfig({
 					label: '玩家指南', translations: { en: 'Player guide' },
 					items: [
 						{ slug: 'guide/install' },
+						{ slug: 'guide/videos' },
 						{ slug: 'guide/robots' },
 						{ slug: 'guide/driving' },
 						{ slug: 'guide/fpv' },

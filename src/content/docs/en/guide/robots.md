@@ -1,21 +1,21 @@
 ---
 title: Robots
-description: "Five live physical robots: Booster T2, K1 and T1, Unitree G1 and Go1."
+description: "Four public robots: Booster K1 and T1, Unitree G1 and Go1. Local T2 integration is optional."
 ---
 
 MujoBots has two kinds of robots:
 
-- **Live physical robots**: Booster T2, K1 and T1, Unitree G1 and Go1. Every joint is driven by motor torque and every step is chosen by the robot's own learned policy, so they can be pushed over and they can trip.
-- **Exhibits**: the 33 robots in the catalogue. They replay precomputed motion and run no physics; see [Robot catalogue](/en/guide/exhibits/).
+- **Live physical robots**: The release includes Booster K1 and T1, Unitree G1 and Go1. T2 physics requires the local adapter and compatible user-supplied inputs. Every joint is driven by motor torque and every step is chosen by the robot's own learned policy, so they can be pushed over and they can trip.
+- **Exhibits**: the 34 robots in the catalogue. They replay precomputed motion and run no physics; see [Robot catalogue](/en/guide/exhibits/).
 
 Each live robot lives in its own robot pack: install a pack to get that robot.
 
 | Robot | Walking | Gets up | Ball |
 |---|---|---|---|
-| Booster T2 | learned WALK policy | yes | pushes the ball by walking |
+| Booster T2 (BYO) | learned WALK policy | yes | pushes the ball by walking |
 | Unitree G1 | SONIC tracking reference motion | no | dribble motion |
-| Booster K1 | B-Human 2026 code-release networks | no | in-walk kick |
-| Booster T1 | B-Human 2026 code-release networks | no | in-walk kick |
+| Booster K1 | B-Human / Booster official walking | no | in-walk kick |
+| Booster T1 | B-Human / Booster official walking | no | in-walk kick |
 | Unitree Go1 | MuJoCo Playground joystick policy | no | — |
 
 ## Spawning

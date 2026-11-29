@@ -3,6 +3,10 @@ title: Museum world
 description: "Download the MujoVerse desktop demo pack or standalone museum save."
 ---
 
+[Current ecosystem pack (two worlds)](https://github.com/MujoVerse/ecosystem/releases/download/v1.21.1-rc.1/MujoVerse-Ecosystem-1.21.1-rc.1.mrpack). The following preview remains available for its original versions.
+
+[Furnished Deluxe instance](https://github.com/MujoVerse/ecosystem/releases/download/v1.21.1-rc.1/MujoVerse-Museum-Deluxe-1.21.1-rc.1.mrpack) · [G1 motion-control museum plugin](https://github.com/MujoVerse/ecosystem/tree/main/MujoCraft/museum)
+
 **[Download the desktop pack (.mrpack)](https://github.com/MujoVerse/MujoVerse.github.io/releases/download/museum-1.21.1-preview.1/MujoVerse-Museum-1.21.1-preview.1.mrpack)** · **[Download world only (ZIP)](/worlds/MujoVerse-Museum-1.21.1-preview.1-world.zip)** · [Visit in browser](/en/demo/)
 
 ## Install the preview

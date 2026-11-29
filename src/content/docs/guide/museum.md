@@ -3,6 +3,10 @@ title: 博物馆存档
 description: "下载 MujoVerse 桌面试玩整合包或独立存档，参观机器人博物馆。"
 ---
 
+[当前生态整合包（含两张地图）](https://github.com/MujoVerse/ecosystem/releases/download/v1.21.1-rc.1/MujoVerse-Ecosystem-1.21.1-rc.1.mrpack)。以下保留旧桌面预览版的下载与版本说明。
+
+[精装博物馆整合包（含装饰与光影）](https://github.com/MujoVerse/ecosystem/releases/download/v1.21.1-rc.1/MujoVerse-Museum-Deluxe-1.21.1-rc.1.mrpack) · [G1 运控博物馆独立模组](https://github.com/MujoVerse/ecosystem/tree/main/MujoCraft/museum)
+
 **[下载桌面试玩整合包（.mrpack）](https://github.com/MujoVerse/MujoVerse.github.io/releases/download/museum-1.21.1-preview.1/MujoVerse-Museum-1.21.1-preview.1.mrpack)** · **[只下载存档（ZIP）](/worlds/MujoVerse-Museum-1.21.1-preview.1-world.zip)** · [网页参观](/demo/)
 
 ## 安装试玩

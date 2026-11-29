@@ -3,6 +3,8 @@ title: Video tutorials
 description: Two narrated Chinese tutorials covering the ecosystem and driving Go1.
 ---
 
+[Watch both parts on Bilibili (Mandarin with Chinese subtitles)](https://www.bilibili.com/video/BV16p1LzkEmd/)
+
 ## Try the ecosystem · 1:25
 
 <video controls playsinline preload="none" aria-label="MujoVerse Ecosystem" poster="/media/tutorials/MujoVerse-Ecosystem-Guide.zh-CN.jpg" style="width:100%;height:auto" width="1920" height="1080">

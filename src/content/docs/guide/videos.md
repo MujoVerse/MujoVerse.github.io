@@ -3,6 +3,8 @@ title: 视频教程
 description: 两部带中文旁白和字幕的 MujoVerse 实机教学。
 ---
 
+[在哔哩哔哩观看（双 P，中文字幕）](https://www.bilibili.com/video/BV16p1LzkEmd/)
+
 ## 生态玩法：从安装到记录行走 · 1:25
 
 <video controls playsinline preload="none" aria-label="MujoVerse Ecosystem" poster="/media/tutorials/MujoVerse-Ecosystem-Guide.zh-CN.jpg" style="width:100%;height:auto" width="1920" height="1080">
